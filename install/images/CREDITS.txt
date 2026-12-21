@@ -1,0 +1,19 @@
+Item icons. ox_inventory loads <item name>.png from ox_inventory/web/images.
+
+Supplied by the server owner. Origin and license not recorded:
+confirm redistribution rights, or swap in the CC0 fallback below, before a public release.
+  th_angle_grinder.png  th_bonds.png  th_cash_bundle.png
+  th_diamonds.png  th_dispatch_card.png  th_electronics.png
+
+From "FiveM Inventory Icons - Photoreal 3D" by SwisserDev, CC0 1.0 Universal (public domain):
+https://github.com/SwisserDev/fivem-icons-photoreal, commit 686660f08e2ff290e955d5393f057e0105f6ed42, png-256 folder
+  th_gold_bar.png       valuables/goldbar.png
+  th_contraband.png     drugs/coke_brick.png
+
+CC0 fallbacks from the same commit for the owner-supplied icons:
+  th_angle_grinder.png  tools/angle_grinder.png
+  th_bonds.png          documents/envelope_sealed.png
+  th_cash_bundle.png    valuables/cash_stack.png
+  th_diamonds.png       valuables/diamond.png
+  th_dispatch_card.png  documents/security_card_02.png
+  th_electronics.png    security/night_vision_goggles.png
